@@ -31,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=fd3917da" width="300" alt="A network destroyed and rebuilt identically from code"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=750fc963" width="300" alt="A network destroyed and rebuilt identically from code"></p>
 
 The staging server is gone, and the person who built it by hand is on holiday. Nobody knows which subnet, rules, image or commands were used, so the team cannot test releases. Your fire drill: write it as code, so anyone can delete everything and get it back.
 
